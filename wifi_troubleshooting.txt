@@ -1,0 +1,5 @@
+University Wi-Fi Troubleshooting
+Check that Wi-Fi is enabled on your device.
+Connect to University_Student_WiFi using your university credentials.
+Restart your device if the connection fails.
+Contact Network Support if the problem continues.

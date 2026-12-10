@@ -1,0 +1,5 @@
+Software Installation Guide
+Open the university software portal.
+Search for the required approved software.
+Download and install the software using university instructions.
+Contact Software Support if installation fails.

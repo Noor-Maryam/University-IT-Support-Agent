@@ -1,0 +1,82 @@
+[
+    {
+        "ticket_id": "T1001",
+        "student_id": "S001",
+        "category": "Login Issue",
+        "issue": "Password reset",
+        "status": "Open",
+        "priority": "High",
+        "assigned_to": "IT Support Team",
+        "estimated_cost": 0
+    },
+    {
+        "ticket_id": "T1002",
+        "student_id": "S002",
+        "category": "Wi-Fi",
+        "issue": "Campus Wi-Fi disconnecting",
+        "status": "In Progress",
+        "priority": "Medium",
+        "assigned_to": "Network Team",
+        "estimated_cost": 0
+    },
+    {
+        "ticket_id": "T1003",
+        "student_id": "S003",
+        "category": "Software",
+        "issue": "Python installation",
+        "status": "Open",
+        "priority": "Medium",
+        "assigned_to": "Software Team",
+        "estimated_cost": 0
+    },
+    {
+        "ticket_id": "T1004",
+        "student_id": "S004",
+        "category": "Hardware",
+        "issue": "Laptop keyboard problem",
+        "status": "Resolved",
+        "priority": "Low",
+        "assigned_to": "Hardware Team",
+        "estimated_cost": 2500
+    },
+    {
+        "ticket_id": "T1005",
+        "student_id": "S005",
+        "category": "Email",
+        "issue": "Email login failed",
+        "status": "Open",
+        "priority": "High",
+        "assigned_to": "Email Support Team",
+        "estimated_cost": 0
+    },
+    {
+        "ticket_id": "T1006",
+        "student_id": "S006",
+        "category": "Printer",
+        "issue": "Printer not printing",
+        "status": "In Progress",
+        "priority": "Medium",
+        "assigned_to": "IT Support Team",
+        "estimated_cost": 500
+    },
+    {
+        "ticket_id": "T1007",
+        "student_id": "S007",
+        "category": "LMS",
+        "issue": "Learning portal access",
+        "status": "Open",
+        "priority": "High",
+        "assigned_to": "LMS Support Team",
+        "estimated_cost": 0
+    },
+    {
+        "ticket_id": "T1008",
+        "student_id": "S008",
+        "category": "Security",
+        "issue": "Phishing email",
+        "status": "Resolved",
+        "priority": "High",
+        "assigned_to": "Security Team",
+        "estimated_cost": 0
+    }
+]
